@@ -1,0 +1,45 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site2.master.cs" Inherits="WebApplication1.Site2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<style>
+    #nav{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+</style>
+
+
+<body style="background-image: url('/Images/hotel.jpg');background-repeat:no-repeat;background-size:cover">
+   
+   
+    <header style="background-color:black">
+        <h1 style="text-align:center;color:white">Hotel Management System</h1>
+
+        <div id="nav">
+             <a style="text-decoration:none;font-size:19px;color:white" href="loginPage.aspx">Login Page</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a style="text-decoration:none;font-size:19px;color:white" href="UserRegister.aspx">User Registration</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a style="text-decoration:none;font-size:19px;color:white" href="UserDetails.aspx">User Details</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a style="text-decoration:none;font-size:19px;color:white" href="HotelRegister.aspx">Hotel Registration</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <a style="text-decoration:none;font-size:19px;color:white" href="HotelDetails.aspx">Hotel Details</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            
+            </div>
+    </header>
+
+
+    <p id="con">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+    </p>
+    <footer style="color:antiquewhite">
+        @copyright by Sachin_Waghmare 
+    </footer>
+
+</body>
+</html>
